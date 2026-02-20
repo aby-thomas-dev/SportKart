@@ -1,0 +1,20 @@
+# Root node
+node_modules/
+
+# React
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Django
+backend/venv/
+backend/__pycache__/
+*.pyc
+db.sqlite3
+
+# Environment
+.env
+
+# VS Code
+.vscode/
+backend/media/

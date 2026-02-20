@@ -1,0 +1,506 @@
+/* =====================================================
+   GLOBAL RESET
+===================================================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #020617;
+}
+
+/* =====================================================
+   PAGE ROOT
+===================================================== */
+.admin-products-root {
+  min-height: calc(100vh - 140px);
+  padding: 48px 32px 90px;
+
+  background:
+    radial-gradient(circle at 15% 20%, rgba(56,189,248,0.15), transparent 45%),
+    radial-gradient(circle at 85% 30%, rgba(250,204,21,0.15), transparent 45%),
+    linear-gradient(180deg, #020617, #020617);
+
+  display: flex;
+  justify-content: center;
+}
+
+/* =====================================================
+   CONTAINER
+===================================================== */
+.admin-products-container {
+  width: 100%;
+  max-width: 1400px;
+}
+
+/* =====================================================
+   MAIN CARD
+===================================================== */
+.admin-panel-card {
+  background: #ffffff !important;
+  border-radius: 28px !important;
+  padding: 8px;
+
+  box-shadow:
+    0 28px 60px rgba(2, 6, 23, 0.45),
+    inset 0 1px 0 rgba(255,255,255,0.9);
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+.product-header {
+  margin-bottom: 18px;
+}
+
+.product-header h5 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #020617;
+  letter-spacing: -0.3px;
+}
+
+/* =====================================================
+   ADD BUTTON (UNCHANGED)
+===================================================== */
+
+/* =====================================================
+   ADD BUTTON
+===================================================== */
+.add-btn {
+  background: linear-gradient(135deg, #22d3ee, #38bdf8) !important;
+  color: #ffffff !important;
+
+  border-radius: 10px !important;
+  padding: 11px 24px !important;
+
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  text-transform: none !important;
+
+  box-shadow:
+    0 4px 16px rgba(34, 211, 238, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3) !important;
+
+  transition: all 0.2s ease !important;
+}
+
+/* ================= HOVER ================= */
+.add-btn:hover {
+  background: linear-gradient(135deg, #06b6d4, #22d3ee) !important;
+
+  transform: translateY(-2px) !important;
+
+  box-shadow:
+    0 6px 20px rgba(34, 211, 238, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3) !important;
+}
+
+/* ================= ICON ================= */
+.add-btn .MuiSvgIcon-root {
+  font-size: 20px !important;
+}
+
+/* =====================================================
+   TOTAL BAR
+===================================================== */
+.product-total-bar {
+  margin: 28px 32px;
+  padding: 20px 28px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ecfeff 0%, #cffafe 100%);
+  border: 2px solid #67e8f9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 
+    0 4px 16px rgba(6, 182, 212, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.product-total-bar span {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: 0.3px;
+}
+
+.product-total-bar strong {
+  font-size: 32px;
+  font-weight: 800;
+  color: #0891b2;
+  padding: 8px 24px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 
+    0 4px 12px rgba(8, 145, 178, 0.2),
+    inset 0 -2px 0 rgba(8, 145, 178, 0.1);
+  min-width: 80px;
+  text-align: center;
+}
+/* =====================================================
+   TABLE (CRITICAL FIX)
+===================================================== */
+/* =====================================================
+   TABLE (FINAL – DO NOT MODIFY)
+===================================================== */
+.admin-table {
+  width: 100%;
+  table-layout: fixed;      /* 🔥 REQUIRED */
+  border-radius: 22px;
+  overflow: hidden;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+.admin-table thead {
+  background: linear-gradient(135deg, #22d3ee, #38bdf8) !important;
+}
+
+.admin-table thead .MuiTableCell-root {
+  padding: 16px 20px !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  color: #ffffff !important;
+  letter-spacing: 1px !important;
+  text-transform: uppercase !important;
+  border-bottom: none !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Align actions header to the right */
+.admin-table thead .MuiTableCell-root:last-child {
+  text-align: right !important;
+}
+
+/* ================= TABLE BODY ================= */
+.admin-table tbody .MuiTableCell-root {
+  padding: 18px 20px !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  color: #1e293b !important;
+  border-bottom: 1px solid #f1f5f9 !important;
+  vertical-align: middle !important;
+}
+
+/* First cell - Product with image and name */
+.admin-table tbody .MuiTableCell-root:first-child {
+  min-width: 250px;
+}
+
+/* Ensure proper width for each column */
+.admin-table thead .MuiTableCell-root:nth-child(1) {
+  min-width: 250px;
+}
+
+.admin-table thead .MuiTableCell-root:nth-child(2) {
+  min-width: 150px;
+}
+
+.admin-table thead .MuiTableCell-root:nth-child(3) {
+  min-width: 120px;
+}
+
+.admin-table thead .MuiTableCell-root:nth-child(4) {
+  min-width: 140px;
+}
+
+.admin-table thead .MuiTableCell-root:nth-child(5) {
+  min-width: 130px;
+  text-align: right;
+}
+
+.admin-table tbody .MuiTableRow-root {
+  transition: all 0.2s ease;
+  background: #ffffff;
+}
+
+.admin-table tbody .MuiTableRow-root:nth-child(even) {
+  background: #fafbfc;
+}
+
+.admin-table tbody .MuiTableRow-root:hover {
+  background: linear-gradient(90deg, #f0fdff 0%, #ffffff 100%) !important;
+  transform: translateX(4px);
+  box-shadow: 0 2px 8px rgba(34, 211, 238, 0.08);
+}
+
+.admin-table tbody .MuiTableRow-root:last-child .MuiTableCell-root {
+  border-bottom: none !important;
+}
+
+
+/* =====================================================
+   BODY
+===================================================== */
+.admin-table td {
+  padding: 20px 24px !important;
+  font-size: 14.5px;
+  font-weight: 500;
+  color: #020617;
+  border-bottom: 1px solid #e5e7eb !important;
+}
+
+/* Row striping */
+.admin-table tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.admin-table tbody tr:hover {
+  background: #eef2ff;
+}
+
+/* =====================================================
+   ALIGNMENT (VISUAL FIX)
+===================================================== */
+.admin-table th:first-child,
+.admin-table td:first-child {
+  text-align: left;
+}
+
+.admin-table th:nth-child(2),
+.admin-table th:nth-child(3),
+.admin-table th:nth-child(4),
+.admin-table td:nth-child(2),
+.admin-table td:nth-child(3),
+.admin-table td:nth-child(4) {
+  text-align: center;
+}
+
+.admin-table th:last-child,
+.admin-table td:last-child {
+  text-align: center;
+}
+
+/* =====================================================
+   PRODUCT CELL
+===================================================== */
+.admin-table td:first-child .MuiStack-root {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* =====================================================
+   TABLE HEADER
+===================================================== */
+.admin-table thead {
+  background: linear-gradient(90deg, #020617, #0f172a);
+}
+
+.admin-table th {
+  padding: 20px 24px !important;
+  font-size: 13.5px !important;
+  font-weight: 700 !important;
+  color: #ffffff !important;
+  letter-spacing: 1px;
+  border-bottom: none !important;
+}
+
+/* =====================================================
+   TABLE BODY
+===================================================== */
+.admin-table td {
+  padding: 20px 24px !important;
+  font-size: 14.5px;
+  font-weight: 500;
+  color: #020617;
+  border-bottom: 1px solid #e5e7eb !important;
+}
+
+/* Row striping */
+.admin-table tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.admin-table tbody tr:hover {
+  background: #eef2ff;
+}
+
+/* =====================================================
+   ALIGNMENT FIX (THIS IS THE KEY)
+===================================================== */
+
+/* Product column */
+.admin-table th:first-child,
+.admin-table td:first-child {
+  text-align: left !important;
+}
+
+/* Brand, Price, Stock */
+.admin-table th:nth-child(2),
+.admin-table th:nth-child(3),
+.admin-table th:nth-child(4),
+.admin-table td:nth-child(2),
+.admin-table td:nth-child(3),
+.admin-table td:nth-child(4) {
+  text-align: center !important;
+}
+
+/* Actions */
+.admin-table th:last-child,
+.admin-table td:last-child {
+  text-align: right !important;
+}
+
+/* =====================================================
+   PRODUCT CELL
+===================================================== */
+.product-thumb {
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 8px 22px rgba(15,23,42,0.25);
+}
+
+.product-thumb.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* Fix stack alignment */
+.admin-table td:first-child .MuiStack-root {
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+}
+
+/* =====================================================
+   BRAND
+===================================================== */
+.brand-text {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 8px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid #e2e8f0;
+  transition: all 0.2s ease;
+}
+
+.admin-table tbody .MuiTableRow-root:hover .brand-text {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+
+/* =====================================================
+   PRICE
+===================================================== */
+/* =====================================================
+   PRICE
+===================================================== */
+/* =====================================================
+   PRICE (NO YELLOW, NO GLOW)
+===================================================== */
+.price-text {
+  font-size: 16px;
+  font-weight: 700;
+
+  /* ✅ CLEAN DARK TEXT */
+  color: #1e293b;
+
+  /* ❌ REMOVE ALL SHADING */
+  background: none !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+
+/* =====================================================
+   STOCK CHIP (UNCHANGED)
+===================================================== */
+.stock-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.2s ease;
+}
+
+.stock-chip.in-stock {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.stock-chip.in-stock::before {
+  content: '✓';
+  font-size: 14px;
+}
+
+.stock-chip.out-stock {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+.stock-chip.out-stock::before {
+  content: '✕';
+  font-size: 14px;
+}
+
+.admin-table tbody .MuiTableRow-root:hover .stock-chip {
+  transform: scale(1.05);
+}
+
+/* =====================================================
+   ACTION BUTTONS
+===================================================== */
+.MuiIconButton-root {
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.MuiIconButton-root:hover {
+  transform: translateY(-2px);
+  background: rgba(37,99,235,0.08);
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+.user-footer {
+  background: linear-gradient(90deg, #020617, #0f172a);
+  color: #e5e7eb;
+  text-align: center;
+  padding: 18px 0;
+  font-size: 14px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.user-footer span {
+  color: #facc15;
+  font-weight: 600;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+@media (max-width: 1024px) {
+  .admin-products-root {
+    padding: 32px 16px 80px;
+  }
+
+  .product-header h5 {
+    font-size: 24px;
+  }
+
+  .admin-table td,
+  .admin-table th {
+    padding: 14px !important;
+  }
+}

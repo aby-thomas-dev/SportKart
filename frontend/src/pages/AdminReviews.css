@@ -1,0 +1,155 @@
+
+/* ================= ROOT ================= */
+.admin-home {
+  padding: 64px 36px 120px;
+  min-height: calc(100vh - 160px);
+
+  background:
+    radial-gradient(circle at 50% 0%, rgba(56,189,248,0.22), transparent 60%),
+    linear-gradient(180deg, #020617, #020617);
+}
+
+/* ================= PAGE TITLE ================= */
+.admin-title {
+  text-align: center;
+  font-size: 40px;
+  font-weight: 900;
+  letter-spacing: 0.8px;
+  color: #ffffff;
+  margin-bottom: 56px;
+  text-shadow: 0 8px 30px rgba(0,0,0,0.6);
+}
+
+/* ================= TABLE CONTAINER ================= */
+.admin-table-wrapper {
+  max-width: 1320px;
+  margin: auto;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255,255,255,0.96),
+      rgba(248,250,252,0.94)
+    );
+
+  border-radius: 26px;
+  overflow: hidden;
+
+  box-shadow:
+    0 45px 120px rgba(0,0,0,0.55),
+    inset 0 1px 0 rgba(255,255,255,0.75);
+
+  backdrop-filter: blur(22px);
+}
+
+/* ================= TABLE ================= */
+.admin-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+/* ================= HEADER ================= */
+.admin-table thead {
+  background: linear-gradient(135deg, #0f2027, #203a43);
+}
+
+.admin-table thead th {
+  padding: 22px 20px;
+  font-size: 13px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: #e5e7eb;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+/* ================= ROW ================= */
+.admin-table tbody tr {
+  position: relative;
+  transition:
+    background 0.28s ease,
+    transform 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.admin-table tbody tr:hover {
+  background: #ffffff;
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 0 0 9999px rgba(15,23,42,0.015),
+    0 12px 30px rgba(15,23,42,0.12);
+}
+
+/* ================= CELL ================= */
+.admin-table tbody td {
+  padding: 22px 20px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #0f172a;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: middle;
+}
+
+/* ================= PRODUCT ================= */
+.admin-table td:first-child {
+  font-weight: 900;
+  font-size: 16px;
+  color: #0f766e;
+}
+
+/* ================= USER ================= */
+.admin-table td:nth-child(2) {
+  font-size: 14px;
+  color: #334155;
+  opacity: 0.95;
+}
+
+/* ================= RATING ================= */
+.admin-table td:nth-child(3) {
+  font-size: 22px;
+  letter-spacing: 5px;
+  color: #facc15;
+
+  text-shadow:
+    0 0 12px rgba(250,204,21,0.9),
+    0 4px 12px rgba(250,204,21,0.6);
+}
+
+/* ================= COMMENT ================= */
+.comment-cell {
+  max-width: 520px;
+  line-height: 1.75;
+  font-size: 15px;
+  color: #1e293b;
+  word-break: break-word;
+}
+
+/* ================= DATE ================= */
+.admin-table td:last-child {
+  font-size: 14px;
+  font-weight: 700;
+  color: #475569;
+  white-space: nowrap;
+}
+
+/* ================= EMPTY STATE ================= */
+.admin-table tbody td[colspan] {
+  padding: 64px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #64748b;
+  text-align: center;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 1024px) {
+  .admin-table-wrapper {
+    overflow-x: auto;
+  }
+
+  .admin-table {
+    min-width: 1000px;
+  }
+}

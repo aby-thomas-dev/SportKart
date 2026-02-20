@@ -1,0 +1,291 @@
+/* ================= GLOBAL RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: hidden;
+}
+
+/* ================= PAGE LAYOUT ================= */
+.admin-users-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =====================================================
+   HEADER – EXACT SAME AS ADMIN DASHBOARD
+===================================================== */
+.admin-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+
+  height: 70px;
+  background: linear-gradient(90deg, #6b7ce3, #7a5bb3);
+  color: #ffffff;
+}
+
+.header-inner {
+  max-width: 1400px;
+  margin: auto;
+  padding: 0 32px;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LEFT */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 900;
+  color: #ffffff;
+}
+
+.admin-label {
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+/* RIGHT */
+.admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-profile .MuiAvatar-root {
+  background: rgba(255,255,255,0.25);
+  color: #ffffff;
+}
+
+.admin-role {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* =====================================================
+   PAGE BACKGROUND
+===================================================== */
+.admin-users-page {
+  flex: 1;
+  padding: 60px 20px;
+
+  background:
+    radial-gradient(circle at 15% 20%, rgba(56,189,248,0.18), transparent 45%),
+    radial-gradient(circle at 85% 30%, rgba(250,204,21,0.15), transparent 45%),
+    linear-gradient(180deg, #020617, #020617);
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* ================= MAIN CARD ================= */
+.admin-users-card {
+  width: 100%;
+  max-width: 1150px;
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 40px;
+
+  box-shadow:
+    0 30px 70px rgba(2, 6, 23, 0.35),
+    inset 0 1px 0 rgba(255,255,255,0.9);
+}
+
+/* ================= USERS HEADER ================= */
+.users-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 26px;
+}
+
+.users-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #020617;
+}
+
+.users-title::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  margin-top: 8px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #38bdf8, #facc15);
+}
+
+.users-count {
+  background: #e2e8f0;
+  color: #020617;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ================= SEARCH ================= */
+.users-search {
+  margin-bottom: 28px;
+}
+
+.users-search input {
+  width: 100%;
+  padding: 16px 20px;
+  border-radius: 16px;
+  border: 2px solid #c7d2fe;
+  font-size: 15px;
+  font-weight: 500;
+  color: #020617;
+  background: #ffffff;
+  outline: none;
+  transition: all 0.25s ease;
+  caret-color: #020617;
+}
+
+.users-search input::placeholder {
+  color: #64748b;
+}
+
+.users-search input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 4px rgba(56,189,248,0.25);
+}
+
+/* Autofill fix */
+.users-search input:-webkit-autofill {
+  -webkit-text-fill-color: #020617 !important;
+  box-shadow: 0 0 0 1000px #ffffff inset !important;
+}
+
+/* ================= TABLE ================= */
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.users-table thead {
+  background: #020617;
+}
+
+.users-table th {
+  padding: 18px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.users-table td {
+  padding: 20px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 15px;
+  font-weight: 500;
+  color: #020617;
+}
+
+.users-table tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.users-table tbody tr:hover {
+  background: #eef2ff;
+}
+
+/* ================= STATUS ================= */
+.status {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status.active {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* ================= DELETE BUTTON ================= */
+.delete-btn {
+  background: #ef4444;
+  color: #ffffff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+  transform: translateY(-1px);
+}
+
+/* ================= STATES ================= */
+.state-text {
+  text-align: center;
+  padding: 40px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #475569;
+}
+
+/* =====================================================
+   FOOTER – EXACT SAME AS ADMIN DASHBOARD
+===================================================== */
+.admin-footer {
+  height: 64px;
+  background: linear-gradient(90deg, #6b7ce3, #7a5bb3);
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.admin-footer span {
+  font-weight: 700;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .admin-users-card {
+    padding: 28px;
+  }
+
+  .users-title {
+    font-size: 24px;
+  }
+
+  .users-table th,
+  .users-table td {
+    padding: 14px;
+  }
+}

@@ -1,0 +1,263 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  background: #f1f5f9;
+}
+
+/* ================= LAYOUT ================= */
+.orders-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ================= PAGE ================= */
+.orders-page {
+  flex: 1;
+  padding: 120px 32px 60px;
+  background: linear-gradient(180deg, #f8fafc, #eef2f7);
+}
+
+.orders-title {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 36px;
+  color: #0f172a;
+  letter-spacing: 0.4px;
+}
+
+/* ================= SUCCESS MESSAGE ================= */
+.order-success-msg {
+  max-width: 1100px;
+  margin: 0 auto 20px;
+  background: #dcfce7;
+  color: #166534;
+  padding: 14px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-align: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+/* ================= TABLE WRAPPER ================= */
+.orders-table-wrapper {
+  max-width: 1100px;
+  margin: auto;
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow:
+    0 25px 50px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+/* ================= TABLE ================= */
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.orders-table thead {
+  background: linear-gradient(90deg, #0d6efd, #2563eb);
+}
+
+.orders-table th {
+  padding: 16px 18px;
+  font-size: 12.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #ffffff;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.orders-table td {
+  padding: 16px 18px;
+  font-size: 14px;
+  color: #334155;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: middle;
+}
+
+/* ================= ROW HOVER ================= */
+.orders-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* ================= PRICE ================= */
+.price {
+  color: #16a34a;
+  font-weight: 700;
+}
+
+/* ================= PAYMENT STATUS ================= */
+.status {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.status.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status.paid {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status.failed {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* ================= ORDER STATUS ================= */
+.order-status {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.order-status.processing {
+  background: #e0f2fe;
+  color: #075985;
+}
+
+.order-status.shipped {
+  background: #ede9fe;
+  color: #5b21b6;
+}
+
+.order-status.delivered {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.order-status.cancelled {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* ================= VIEW BUTTON ================= */
+.view-btn {
+  background: linear-gradient(90deg, #0d6efd, #2563eb);
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.view-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 18px rgba(13, 110, 253, 0.35);
+}
+
+/* ================= EXPANDED ROW ================= */
+.expand-row td {
+  background: #f8fafc;
+  animation: fadeIn 0.35s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= ITEMS ================= */
+.items-wrapper {
+  display: flex;
+  gap: 18px;
+  padding: 16px 0;
+  flex-wrap: wrap;
+}
+
+.item-card {
+  display: flex;
+  gap: 14px;
+  background: #ffffff;
+  padding: 14px;
+  border-radius: 12px;
+  min-width: 260px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.item-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.12);
+}
+
+.item-card img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: #334155;
+}
+
+.item-info strong {
+  font-size: 14px;
+  color: #0f172a;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .orders-page {
+    padding: 110px 20px 50px;
+  }
+
+  .orders-table th,
+  .orders-table td {
+    padding: 14px 12px;
+    font-size: 13px;
+  }
+
+  .item-card {
+    min-width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .orders-title {
+    font-size: 24px;
+  }
+
+  .view-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}
